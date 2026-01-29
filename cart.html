@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="https://kit.fontawesome.com/435f682016.js" crossorigin="anonymous"></script>
+  <title>E-Commerce</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+    <header>
+      
+        <div class="header-top">
+          <div class="container header-cover ">
+        <div><h4>Free Shopping 30 days return or refund guarantee</h4></div>
+        <div class="sign"> <a href="#">SIGN IN</a> <a href="#">SIGN UP</a></div> 
+        </div>
+        </div>
+        <div class="header-bott">
+          <div class="container header-bott-cover">
+          <div class="logo">
+            <img src="logo.jpg" alt="" height="">
+          </div>
+          <div class="nav">
+            <ul class="navlinks">
+              <li><a href="./index.html">HOME</a></li>
+              <li><a href="">ABOUT</a></li>
+              <li><a href="">PRODUCTS</a></li>
+              <li><a href="">CONTACT</a></li>
+              <li ><a href="./cart.html" class="cartnumber"><i class="fa-solid fa-cart-shopping ">0</i></a>  </li>
+            </ul>
+          
+        </div>
+        <div class="threebars"><i class="fa-solid fa-bars"></i></div>
+        </div>
+        </header>
+        <!-- header section ends here -->
+         <!-- carts product section  -->
+         <div class="cartproduct container">
+          <div class="cartproductcontainer ">
+            
+          </div>
+          <div class="totalcontainer">
+          <div class="totalprice">
+            <p>Selected Offer Summary</p>
+            <div ><p>Sub Total:</p><p class="subtotal"></p></div>
+            <div><p>Tax:</p><p class="totaltax">₹50</p></div>
+            <hr>
+            <div ><p>Final Total</p ><p class="finalprice"></p></div>
+          </div>
+         </div>
+         </div>
+         <!-- TEMPLATE -->
+          <template id="templateforcart">
+            <div class="cart" id="cardvalue">
+              <div><p class="cartcategory"></p></div>
+              <div class="cartimage"> <img src="" alt="" class="cartimg"></div>
+              <div class="cartname"><p class="cartprodname"></p></div>
+              <div><p class="cartprodprice"></p></div>
+              <div class="quantitycontainer">
+                <button class="increment">+</button>
+                <p class="quantityofprod"></p>
+                <button class="decerement">-</button>
+              </div>
+              <button class="removebtn">Remove</button>
+            </div>
+
+          </template>
+
+              <!-- carts product section ends here  -->
+        <!-- footer section starts -->
+         <div class="footer">
+            <div class="container foot">
+              <div class="upper">
+              <div class="foot1">
+                <div class="footerlogo">
+                  <img src="logo.jpg" alt="" height="20px"></div>
+                  <p> Welcome to Thapa Store your ultimate destination for cutting edge gadgets</p>
+                  <div class="logocontainer">
+                    <img src="logo2.jpg" alt="" class="footerimages">
+                    <img src="logo3.jpg" alt="" class="footerimages">
+                    <img src="logo4.jpg" alt="" class="footerimages">
+                    <img src="logo5.jpg" alt="" class="footerimages">
+                    <img src="logo6.jpg" alt="" class="footerimages">
+                  </div>
+                
+
+              </div>
+              <div class="combo">
+              <div class="foot2">
+                
+                  <h3>SHOPPING</h3>
+                 
+                    <p>Computer Store</p>
+                    <p>Laptop Store</p>
+                    <p>Acessories</p>
+                    <p>Sales and Discount</p>
+                 
+              </div>
+              <div class="foot3">
+                
+                  <h3>EXPERIENCE</h3>
+                  
+                    <p>Contact Us</p>
+                    <p>Payment Method</p>
+                    <p>Delivery</p>
+                    <p>Return and Exchanges</p>
+                  
+               
+              </div>
+              </div>
+              <div class="foot4">
+                 <h3>NEWSLETTER</h3>
+                 <p>Be the first to get acess to more discounts and benefits </p>
+                 <input type="email" placeholder="enter your email here" name="email" class="inputbox">
+              </div>
+              </div>
+              <div class="lower">
+                <p>© 2025 Eshika Kumari. All rights reserved.</p>
+              </div>
+
+            </div>
+          </div>
+          <!-- footer section ends -->
+           <script type="module" src="./src/getcartproducts.js"></script>
+        
+</body>
+</html>

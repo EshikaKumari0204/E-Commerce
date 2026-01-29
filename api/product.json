@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "category": "Computers",
+    "brand": "ExampleBrand",
+    "price": 999.99,
+    "stock": 50,
+    "description": "Powerful laptop with Intel i5 processor, 8GB RAM, 256GB SSD, and 14-inch FHD display.",
+    "image": "./images/laptop.png"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "category": "Mobiles",
+    "brand": "TechGadget",
+    "price": 499.99,
+    "stock": 120,
+    "description": "Sleek smartphone with AMOLED display, 128GB storage, and 48MP camera.",
+    "image": "./images/smartphone.png"
+  },
+  {
+    "id": 3,
+    "name": "Wireless Headphones",
+    "category": "Accessories",
+    "brand": "SoundMax",
+    "price": 149.99,
+    "stock": 80,
+    "description": "Noise-cancelling wireless headphones with 30 hours battery life.",
+    "image": "./images/headphones.png"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "category": "Wearables",
+    "brand": "FitLife",
+    "price": 199.99,
+    "stock": 65,
+    "description": "Smart watch with heart-rate monitor, GPS, and water resistance.",
+    "image": "./images/smartwatch.png"
+  },
+  {
+    "id": 5,
+    "name": "Gaming Mouse",
+    "category": "Accessories",
+    "brand": "ProGear",
+    "price": 59.99,
+    "stock": 150,
+    "description": "Ergonomic gaming mouse with RGB lighting and adjustable DPI.",
+    "image": "./images/mouse.png"
+  },
+  {
+    "id": 6,
+    "name": "Mechanical Keyboard",
+    "category": "Accessories",
+    "brand": "KeyMaster",
+    "price": 89.99,
+    "stock": 90,
+    "description": "Mechanical keyboard with blue switches and customizable backlight.",
+    "image": "./images/keyboard.png"
+  }
+]

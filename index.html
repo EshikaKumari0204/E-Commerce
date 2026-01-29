@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Website</title>
+   <link rel="stylesheet" href="./src/style.css">
+   <script src="https://kit.fontawesome.com/435f682016.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div id="app">
+    <header>
+        <div class="header-top">
+          <div class="container header-cover ">
+        <div><h4>Free Shopping 30 days return or refund guarantee</h4></div>
+        <div class="sign"> <a href="#">SIGN IN</a> <a href="#">SIGN UP</a></div> 
+        </div>
+        </div>
+        <div class="header-bott">
+          <div class="container header-bott-cover">
+          <div class="logo">
+            <img src="logo.jpg" alt="" height="">
+          </div>
+          <div class="nav">
+            <ul class="navlinks">
+              <li><a href="./index.html">HOME</a></li>
+              <li><a href="">ABOUT</a></li>
+              <li><a href="">PRODUCTS</a></li>
+              <li><a href="">CONTACT</a></li>
+              <li ><a href="./cart.html" class="cartnumber"><i class="fa-solid fa-cart-shopping ">0</i></a>  </li>
+            </ul>
+          
+        </div>
+          <div class="threebars"><i class="fa-solid fa-bars"></i></div>
+      </div>
+
+    </header>
+    <!-- HERO SECTION -->
+     <div class="hero" style="background-color: skyblue;">
+      <div class="container hero-section">
+        <div class="left">
+          <h4>Explore the latest in Tech Industries</h4>
+          <h1>Your Destination For Cutting Edge-Gadgets!</h1>
+          <p>From ultra-sharp displays to long-lasting battery power, discover 2025’s top-rated gear designed to simplify your day. Upgrade your life with tech that works as hard as you do.</p>
+          <a href="" class="explore">Explore Our Products</a>
+        </div>
+        <div class="right">
+          <img src="hero.jpg" alt="" class="heroimage">
+        </div>
+      </div>
+     </div>
+     <!-- HERO SECTION ENDS HERE  -->
+    <!-- more products section -->
+     <div class="moreproducts">
+      <div class="container prodgrid">
+        <div class="prod">
+       <div class="prodleft">
+        <p>New Year Sale</p>
+        <h3>Get And Extra 50% Off</h3>
+        <a href="">SHOP NOW</a>
+
+       </div>
+       <div class="prodright">
+        <img src="prod1.jpg" alt="">
+       </div>
+        </div>
+        <div class="prod">
+       <div class="prodleft">
+        <p>New Year Sale</p>
+        <h3>40% Discount on Speakers</h3>
+        <a href="">SHOP NOW</a>
+
+       </div>
+       <div class="prodright">
+        <img src="prod2.jpg" alt="">
+       </div>
+        </div>
+        <div class="prod prod3">
+       <div class="prodleft">
+          <p>New Year Sale</p>
+        <h3>Get And Extra 50% Off</h3>
+      
+        <a href="">SHOP NOW</a>
+
+       </div>
+       <div class="prodright">
+        <img src="prod3.jpg" alt="">
+       </div>
+        </div>
+      </div>
+     </div>
+     <!-- more product section -->
+      <!-- features section starts -->
+       <div class="features">
+        <div class="container feat">
+          <div class="feature">
+            <div class="first"> <i class="fa-regular fa-truck  icons"></i></div>
+            <div class="second">
+              <h4>Worldwide Shipping</h4>
+              <p> Order above $1000
+
+              </p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="first">
+              <i class="fa-solid fa-rotate  icons"></i>
+            </div>
+            <div class="second">
+              <h4>Easy 30 day return</h4>
+              <p>Back return in 7 days</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="first">
+             <i class="fa-solid fa-money-bill  icons"></i>
+            </div>
+            <div class="second">
+              <h4>Money Back Guarantee</h4>
+              <p>Guarantee within 30 days</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="first"><i class="fa-solid fa-globe  icons"></i></div>
+            <div class="second">
+              <h4>Easy Online Support</h4>
+              <p>24/7 Any Time Support</p>
+            </div>
+          </div>
+        </div>
+       </div>
+         <!-- features section ends here-->
+          <!-- Main products section -->
+           <div class="products-container">
+             <div class="container">
+              <div class="products-heading"></div>
+             </div>
+              <div class="container">
+              <div id="products-grid">
+
+              </div>
+             </div>
+           </div>
+           <template id="product-template">
+                <div class="productcard " id="cardvalue">
+                  
+                  <div class="category"></div>
+                  <div class="productimg"><img src="" alt="" class="productimage"></div>
+                  <div class="productname">
+
+                  </div>
+                  <div class="rating"><span>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i></span>
+                  </div>
+                  <div class="productinfor"></div>
+                  <div class="price"><span class="currprice"></span><span class="realprice"></span></div>
+                  <div class="stockdetail">Total Stock Available : <span class="stocknum"></span></div>
+                  <div class="quantity">
+                    <p>Quantity Price</p>
+                    <div class="quantitycontrol">
+                      <button class="increase">+</button>
+                      <p class="quan">1</p>
+                       <button class="decrease">-</button>
+
+                    </div>
+                  </div>
+                  <button class="addtocart"><i class="fa-solid fa-cart-arrow-down"></i>Add to Cart</button>
+                
+                </div>
+           </template>
+           <!-- Main products section ends here  -->
+          <!-- details section -->
+           <div class="details">
+            <div class="container detailgrid">
+              <div class="detail1">
+                <div class="one">
+                  <div class="num">1</div>
+                  <h3 class="topic">Wide Selection</h3>
+                  <p class="info">Thopa Store offers a diverse range of gadgets, from smartphones to smart home devices, ensuring you find what you need to elevate your lifestyle and meet your tech requirements.</p>
+
+                </div>
+                <div class="two"> <div class="num">2</div>
+                  <h3 class="topic">Quality Assurance</h3>
+                  <p class="info">Every gadget at Thopa Store undergoes rigorous quality checks, guaranteeing reliability and performance so you can shop with confidence knowing you’re getting the best.</p></div>
+                <div class="three"> <div class="num">3</div>
+                  <h3 class="topic">Competitive Prices</h3>
+                  <p class="info">Enjoy great value at Thopa Store with competitive prices on top-quality gadgets, making cutting-edge technology accessible to all without compromising on quality or performance.</p></div>
+              </div>
+              <div class="detail2">
+                <img src="pic3.jpg" alt="">
+              </div>
+              <div class="detail3">
+                  <div class="four"> <div class="num">4</div>
+                  <h3 class="topic">Expert Guidance</h3>
+                  <p class="info">Our knowledgeable staff provides expert guidance, helping you choose the right gadget to meet your needs and preferences, ensuring you make informed decisions every step of the way.</p></div>
+                <div class="five"> <div class="num">5</div>
+                  <h3 class="topic">Convenient Shopping</h3>
+                  <p class="info">With Thopa Store, shopping for gadgets is easy and convenient. Our user-friendly website and secure payment options ensure a seamless experience from browsing to checkout, all from the comfort of your home.</p></div>
+                <div class="six"> <div class="num">6</div>
+                  <h3 class="topic">Excellent Service</h3>
+                  <p class="info">Thopa Store is committed to providing excellent service to our customers, from prompt assistance with inquiries to handling orders and deliveries. We prioritize your satisfaction every step of the way.</p></div>
+              </div>
+            </div>
+           </div>
+           <!-- detail section ends here -->
+          <!-- footer section -->
+          <div class="footer">
+            <div class="container foot">
+              <div class="upper">
+              <div class="foot1">
+                <div class="footerlogo">
+                  <img src="logo.jpg" alt="" height="20px"></div>
+                  <p> Welcome to Thapa Store your ultimate destination for cutting edge gadgets</p>
+                  <div class="logocontainer">
+                    <img src="logo2.jpg" alt="" class="footerimages">
+                    <img src="logo3.jpg" alt="" class="footerimages">
+                    <img src="logo4.jpg" alt="" class="footerimages">
+                    <img src="logo5.jpg" alt="" class="footerimages">
+                    <img src="logo6.jpg" alt="" class="footerimages">
+                  </div>
+                
+
+              </div>
+              <div class="combo">
+              <div class="foot2">
+                
+                  <h3>SHOPPING</h3>
+                 
+                    <p>Computer Store</p>
+                    <p>Laptop Store</p>
+                    <p>Acessories</p>
+                    <p>Sales and Discount</p>
+                 
+              </div>
+              <div class="foot3">
+                
+                  <h3>EXPERIENCE</h3>
+                  
+                    <p>Contact Us</p>
+                    <p>Payment Method</p>
+                    <p>Delivery</p>
+                    <p>Return and Exchanges</p>
+                  
+               
+              </div>
+              </div>
+              <div class="foot4">
+                 <h3>NEWSLETTER</h3>
+                 <p>Be the first to get acess to more discounts and benefits </p>
+                 <input type="email" placeholder="enter your email here" name="email" class="inputbox">
+              </div>
+              </div>
+              <div class="lower">
+                <p>© 2025 Eshika Kumari. All rights reserved.</p>
+              </div>
+
+            </div>
+          </div>
+          <!-- footer section ends here -->
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
